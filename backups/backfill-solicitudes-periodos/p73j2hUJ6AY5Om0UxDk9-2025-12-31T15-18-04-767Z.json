@@ -1,0 +1,94 @@
+{
+  "solicitudId": "p73j2hUJ6AY5Om0UxDk9",
+  "docPath": "solicitudesVacacionesPermisos/p73j2hUJ6AY5Om0UxDk9",
+  "data": {
+    "folio": "0268",
+    "empleadoId": "NUF1jdo25yTT2AQX0E4q0KXfrZK2",
+    "empleadoNombre": "GLADYS ESTELA VÍCTOR MARTÍNEZ",
+    "tipo": "VACACIONES",
+    "fechaInicio": {
+      "_seconds": 1762408800,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1762408800,
+      "_nanoseconds": 0
+    },
+    "motivo": "1/2 a cuenta de vacaciones y el día martes salí a las 5 pm porque tenía cita en el dentista ",
+    "diasSolicitados": 0.5,
+    "diasVencidosUtilizados": 0,
+    "diasDisponiblesUtilizados": 0.5,
+    "fechaSolicitud": {
+      "_seconds": 1762442399,
+      "_nanoseconds": 15000000
+    },
+    "documentacion": [],
+    "esMedioDia": true,
+    "tipoMedioDia": "TARDE",
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "aprobadorNombre": "CARLOS FERNANDO GARCÍA CASTELLANOS",
+        "estado": "APROBADO",
+        "fechaRespuesta": {
+          "_seconds": 1762452259,
+          "_nanoseconds": 831000000
+        },
+        "fechaVisto": {
+          "_seconds": 1762452238,
+          "_nanoseconds": 983000000
+        },
+        "aprobadorId": "s4li1dGXBMfBRungYUqJk35fCdc2",
+        "tipoAprobador": "JEFE_DIRECTO",
+        "plazoMaximo": {
+          "_seconds": 1762701598,
+          "_nanoseconds": 535000000
+        },
+        "comentarios": "",
+        "nivel": 1
+      },
+      {
+        "plazoMaximo": {
+          "_seconds": 1762874399,
+          "_nanoseconds": 15000000
+        },
+        "tipoAprobador": "RRHH",
+        "nivel": 2,
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "estado": "APROBADO",
+        "fechaRespuesta": {
+          "_seconds": 1762535202,
+          "_nanoseconds": 922000000
+        },
+        "comentarios": ""
+      }
+    ],
+    "historial": [
+      {
+        "accion": "Solicitud aprobada parcialmente (0.5 de 0.5 días)",
+        "comentario": "📅 Días aprobados: . Los días no aprobados quedan disponibles para una nueva solicitud.",
+        "usuarioNombre": "Sistema",
+        "fecha": {
+          "_seconds": 1762452259,
+          "_nanoseconds": 831000000
+        },
+        "usuario": "s4li1dGXBMfBRungYUqJk35fCdc2"
+      },
+      {
+        "fecha": {
+          "_seconds": 1762535202,
+          "_nanoseconds": 922000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1762535205,
+      "_nanoseconds": 207000000
+    },
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+  }
+}

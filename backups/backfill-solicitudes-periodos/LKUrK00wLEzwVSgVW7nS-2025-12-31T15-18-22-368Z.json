@@ -1,0 +1,92 @@
+{
+  "solicitudId": "LKUrK00wLEzwVSgVW7nS",
+  "docPath": "solicitudesVacacionesPermisos/LKUrK00wLEzwVSgVW7nS",
+  "data": {
+    "diasDisponiblesUtilizados": 0,
+    "diasSolicitados": 2,
+    "esMedioDia": false,
+    "fechaSolicitud": {
+      "_seconds": 1759249301,
+      "_nanoseconds": 511000000
+    },
+    "fechaFin": {
+      "_seconds": 1759471200,
+      "_nanoseconds": 0
+    },
+    "diasVencidosUtilizados": 2,
+    "tipo": "VACACIONES",
+    "documentacion": [],
+    "empleadoId": "bbkriwRqD9NOeh0jSWuYB5LD4XB3",
+    "motivo": "Vacaciones",
+    "fechaInicio": {
+      "_seconds": 1759384800,
+      "_nanoseconds": 0
+    },
+    "empleadoNombre": "MANUEL ALAN RUÍZ GUZMÁN",
+    "folio": "0074",
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "estado": "APROBADO",
+        "nivel": 1,
+        "fechaVisto": {
+          "_seconds": 1759268867,
+          "_nanoseconds": 550000000
+        },
+        "tipoAprobador": "JEFE_DIRECTO",
+        "fechaRespuesta": {
+          "_seconds": 1759268943,
+          "_nanoseconds": 475000000
+        },
+        "aprobadorNombre": "MARIZOL AVIGAIL CASTRO RUIZ",
+        "aprobadorId": "qql6VteVZIgVdO2tpY9jkLYr3z52",
+        "plazoMaximo": {
+          "_seconds": 1759508501,
+          "_nanoseconds": 19000000
+        },
+        "comentarios": ""
+      },
+      {
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "nivel": 2,
+        "fechaRespuesta": {
+          "_seconds": 1759271077,
+          "_nanoseconds": 483000000
+        },
+        "plazoMaximo": {
+          "_seconds": 1759681301,
+          "_nanoseconds": 510000000
+        },
+        "estado": "APROBADO",
+        "tipoAprobador": "RRHH",
+        "comentarios": "",
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+      }
+    ],
+    "historial": [
+      {
+        "fecha": {
+          "_seconds": 1759268943,
+          "_nanoseconds": 475000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuarioNombre": "Sistema",
+        "usuario": "qql6VteVZIgVdO2tpY9jkLYr3z52"
+      },
+      {
+        "fecha": {
+          "_seconds": 1759271077,
+          "_nanoseconds": 483000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1759271079,
+      "_nanoseconds": 1000000
+    },
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+  }
+}

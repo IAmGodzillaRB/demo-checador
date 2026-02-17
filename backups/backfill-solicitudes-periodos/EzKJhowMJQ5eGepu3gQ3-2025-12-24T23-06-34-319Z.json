@@ -1,0 +1,120 @@
+{
+  "solicitudId": "EzKJhowMJQ5eGepu3gQ3",
+  "docPath": "solicitudesVacacionesPermisos/EzKJhowMJQ5eGepu3gQ3",
+  "data": {
+    "folio": "0350",
+    "empleadoId": "7NHMgqBauJav7ko65ceeEdsiwWO2",
+    "empleadoNombre": "JORGE BENITO ALAVEZ ALAVEZ",
+    "empleadoEmail": "jorgebenitoalavez@gmail.com",
+    "empleadoPuesto": "",
+    "empleadoDepartamento": "",
+    "tipo": "VACACIONES",
+    "fechaInicio": {
+      "_seconds": 1764108900,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1764108900,
+      "_nanoseconds": 0
+    },
+    "diasSolicitados": 1,
+    "diasVencidosUtilizados": 0,
+    "diasDisponiblesUtilizados": 1,
+    "motivo": "Descanso",
+    "documentacion": [],
+    "esMedioDia": false,
+    "tieneHorarioEspecifico": false,
+    "creadoDesde": "APP_MOVIL",
+    "version": "1.0",
+    "diasIndividuales": [
+      {
+        "_seconds": 1764108900,
+        "_nanoseconds": 0
+      }
+    ],
+    "fechasSeleccionadas": [
+      {
+        "_seconds": 1764108900,
+        "_nanoseconds": 0
+      }
+    ],
+    "fechaSolicitud": {
+      "_seconds": 1764022552,
+      "_nanoseconds": 419000000
+    },
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "fechaRespuesta": {
+          "_seconds": 1764029608,
+          "_nanoseconds": 836000000
+        },
+        "aprobadorNombre": "FELIPE DE JESUS CORTES HERNANDEZ",
+        "plazoMaximo": {
+          "_seconds": 1764281752,
+          "_nanoseconds": 200000000
+        },
+        "fechaVisto": {
+          "_seconds": 1764029577,
+          "_nanoseconds": 986000000
+        },
+        "tipoAprobador": "JEFE_DIRECTO",
+        "estado": "APROBADO",
+        "comentarios": "",
+        "nivel": 1,
+        "aprobadorId": "lnlsrnggVcgnVgcbIZ1Gx1z7Juw2"
+      },
+      {
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "nivel": 2,
+        "plazoMaximo": {
+          "_seconds": 1764454552,
+          "_nanoseconds": 307000000
+        },
+        "tipoAprobador": "RRHH",
+        "estado": "APROBADO",
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "fechaRespuesta": {
+          "_seconds": 1764090110,
+          "_nanoseconds": 50000000
+        },
+        "comentarios": ""
+      }
+    ],
+    "historial": [
+      {
+        "comentario": "Solicitud de Vacaciones creada",
+        "accion": "SOLICITUD_CREADA",
+        "usuarioNombre": "JORGE BENITO ALAVEZ ALAVEZ",
+        "usuario": "7NHMgqBauJav7ko65ceeEdsiwWO2",
+        "fecha": {
+          "_seconds": 1764022552,
+          "_nanoseconds": 402000000
+        }
+      },
+      {
+        "fecha": {
+          "_seconds": 1764029608,
+          "_nanoseconds": 836000000
+        },
+        "usuario": "lnlsrnggVcgnVgcbIZ1Gx1z7Juw2",
+        "accion": "Solicitud aprobada completamente",
+        "usuarioNombre": "Sistema"
+      },
+      {
+        "fecha": {
+          "_seconds": 1764090110,
+          "_nanoseconds": 50000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1764090111,
+      "_nanoseconds": 814000000
+    },
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+  }
+}

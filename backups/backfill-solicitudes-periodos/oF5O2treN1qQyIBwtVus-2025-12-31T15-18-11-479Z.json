@@ -1,0 +1,118 @@
+{
+  "solicitudId": "oF5O2treN1qQyIBwtVus",
+  "docPath": "solicitudesVacacionesPermisos/oF5O2treN1qQyIBwtVus",
+  "data": {
+    "folio": "0094",
+    "empleadoId": "UZj3rEXPL2OKaM6uoKxM2aDk6vH2",
+    "empleadoNombre": "DANIEL ROBLES SANTIAGO",
+    "tipo": "VACACIONES",
+    "fechaInicio": {
+      "_seconds": 1760162400,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1761890400,
+      "_nanoseconds": 0
+    },
+    "motivo": "Vacaciones ",
+    "diasSolicitados": 6,
+    "diasVencidosUtilizados": 0,
+    "diasDisponiblesUtilizados": 6,
+    "fechaSolicitud": {
+      "_seconds": 1759448561,
+      "_nanoseconds": 98000000
+    },
+    "documentacion": [],
+    "esMedioDia": false,
+    "diasIndividuales": [
+      {
+        "_seconds": 1760162400,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1760680800,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1760767200,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1761285600,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1761372000,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1761890400,
+        "_nanoseconds": 0
+      }
+    ],
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "estado": "APROBADO",
+        "fechaRespuesta": {
+          "_seconds": 1759507776,
+          "_nanoseconds": 310000000
+        },
+        "plazoMaximo": {
+          "_seconds": 1759707760,
+          "_nanoseconds": 632000000
+        },
+        "nivel": 1,
+        "tipoAprobador": "JEFE_DIRECTO",
+        "aprobadorNombre": "KEVIN JOSE HERRERA GUERRERO",
+        "fechaVisto": {
+          "_seconds": 1759507742,
+          "_nanoseconds": 437000000
+        },
+        "comentarios": "",
+        "aprobadorId": "O9TK37nQQiXw6I5IKrpnuyssfoE2"
+      },
+      {
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "estado": "APROBADO",
+        "plazoMaximo": {
+          "_seconds": 1759880561,
+          "_nanoseconds": 97000000
+        },
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "tipoAprobador": "RRHH",
+        "nivel": 2,
+        "fechaRespuesta": {
+          "_seconds": 1759507799,
+          "_nanoseconds": 320000000
+        },
+        "comentarios": ""
+      }
+    ],
+    "historial": [
+      {
+        "usuarioNombre": "Sistema",
+        "fecha": {
+          "_seconds": 1759507776,
+          "_nanoseconds": 310000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "O9TK37nQQiXw6I5IKrpnuyssfoE2"
+      },
+      {
+        "fecha": {
+          "_seconds": 1759507799,
+          "_nanoseconds": 320000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1759507801,
+      "_nanoseconds": 304000000
+    },
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+  }
+}

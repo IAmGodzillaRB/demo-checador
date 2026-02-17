@@ -1,0 +1,92 @@
+{
+  "solicitudId": "OELeenyya6t4pomIvLSL",
+  "docPath": "solicitudesVacacionesPermisos/OELeenyya6t4pomIvLSL",
+  "data": {
+    "folio": "0411",
+    "empleadoId": "jnLa673egdSY4ZCa2Sdu9LANhz62",
+    "empleadoNombre": " VERÓNICA MOSQUEDA VELÁZQUEZ",
+    "tipo": "VACACIONES",
+    "fechaInicio": {
+      "_seconds": 1765173600,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1765260000,
+      "_nanoseconds": 0
+    },
+    "motivo": "Cuenta de vacaciones y trámites ",
+    "diasSolicitados": 2,
+    "diasVencidosUtilizados": 0,
+    "diasDisponiblesUtilizados": 2,
+    "fechaSolicitud": {
+      "_seconds": 1764962655,
+      "_nanoseconds": 400000000
+    },
+    "documentacion": [],
+    "esMedioDia": false,
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "comentarios": "",
+        "nivel": 1,
+        "aprobadorNombre": "MARIZOL AVIGAIL CASTRO RUIZ",
+        "fechaRespuesta": {
+          "_seconds": 1764962787,
+          "_nanoseconds": 41000000
+        },
+        "fechaVisto": {
+          "_seconds": 1764962770,
+          "_nanoseconds": 187000000
+        },
+        "aprobadorId": "qql6VteVZIgVdO2tpY9jkLYr3z52",
+        "plazoMaximo": {
+          "_seconds": 1765221854,
+          "_nanoseconds": 889000000
+        },
+        "estado": "APROBADO",
+        "tipoAprobador": "JEFE_DIRECTO"
+      },
+      {
+        "tipoAprobador": "RRHH",
+        "nivel": 2,
+        "plazoMaximo": {
+          "_seconds": 1765394655,
+          "_nanoseconds": 400000000
+        },
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "estado": "APROBADO",
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "fechaRespuesta": {
+          "_seconds": 1764964355,
+          "_nanoseconds": 363000000
+        },
+        "comentarios": ""
+      }
+    ],
+    "historial": [
+      {
+        "usuario": "qql6VteVZIgVdO2tpY9jkLYr3z52",
+        "usuarioNombre": "Sistema",
+        "accion": "Solicitud aprobada completamente",
+        "fecha": {
+          "_seconds": 1764962787,
+          "_nanoseconds": 41000000
+        }
+      },
+      {
+        "fecha": {
+          "_seconds": 1764964355,
+          "_nanoseconds": 363000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1764964358,
+      "_nanoseconds": 128000000
+    },
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+  }
+}

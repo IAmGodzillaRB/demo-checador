@@ -1,0 +1,121 @@
+{
+  "solicitudId": "X5FwHAjHZDK18o9W3QiK",
+  "docPath": "solicitudesVacacionesPermisos/X5FwHAjHZDK18o9W3QiK",
+  "data": {
+    "folio": "0117",
+    "empleadoId": "bbkriwRqD9NOeh0jSWuYB5LD4XB3",
+    "empleadoNombre": "MANUEL ALAN RUÍZ GUZMÁN",
+    "tipo": "VACACIONES",
+    "fechaInicio": {
+      "_seconds": 1760680800,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1761285600,
+      "_nanoseconds": 0
+    },
+    "motivo": "Vacaciones ",
+    "diasSolicitados": 7,
+    "fechaSolicitud": {
+      "_seconds": 1759960657,
+      "_nanoseconds": 667000000
+    },
+    "documentacion": [],
+    "esMedioDia": false,
+    "diasDisponiblesUtilizados": 0,
+    "diasVencidosUtilizados": 7,
+    "diasAprobados": 6,
+    "esAprobacionParcial": true,
+    "fechasAprobadas": [
+      {
+        "_seconds": 1760680800,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1760940000,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1761026400,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1761112800,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1761199200,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1761285600,
+        "_nanoseconds": 0
+      }
+    ],
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "comentarios": "",
+        "fechaRespuesta": {
+          "_seconds": 1761177368,
+          "_nanoseconds": 345000000
+        },
+        "nivel": 1,
+        "fechaVisto": {
+          "_seconds": 1760640040,
+          "_nanoseconds": 201000000
+        },
+        "plazoMaximo": {
+          "_seconds": 1760219857,
+          "_nanoseconds": 241000000
+        },
+        "aprobadorId": "qql6VteVZIgVdO2tpY9jkLYr3z52",
+        "aprobadorNombre": "MARIZOL AVIGAIL CASTRO RUIZ",
+        "estado": "APROBADO",
+        "tipoAprobador": "JEFE_DIRECTO"
+      },
+      {
+        "estado": "APROBADO",
+        "nivel": 2,
+        "tipoAprobador": "RRHH",
+        "plazoMaximo": {
+          "_seconds": 1760392657,
+          "_nanoseconds": 667000000
+        },
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "fechaRespuesta": {
+          "_seconds": 1761231534,
+          "_nanoseconds": 922000000
+        },
+        "comentarios": ""
+      }
+    ],
+    "historial": [
+      {
+        "usuario": "qql6VteVZIgVdO2tpY9jkLYr3z52",
+        "accion": "Solicitud aprobada parcialmente (6 de 7 días)",
+        "usuarioNombre": "Sistema",
+        "comentario": "📅 Días aprobados: 17/10/2025, 20/10/2025, 21/10/2025, 22/10/2025, 23/10/2025, 24/10/2025. Los días no aprobados quedan disponibles para una nueva solicitud.",
+        "fecha": {
+          "_seconds": 1761177368,
+          "_nanoseconds": 344000000
+        }
+      },
+      {
+        "fecha": {
+          "_seconds": 1761231534,
+          "_nanoseconds": 922000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1761231536,
+      "_nanoseconds": 124000000
+    },
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+  }
+}

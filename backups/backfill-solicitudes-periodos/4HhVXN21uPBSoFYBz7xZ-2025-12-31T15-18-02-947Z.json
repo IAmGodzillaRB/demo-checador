@@ -1,0 +1,110 @@
+{
+  "solicitudId": "4HhVXN21uPBSoFYBz7xZ",
+  "docPath": "solicitudesVacacionesPermisos/4HhVXN21uPBSoFYBz7xZ",
+  "data": {
+    "folio": "0398",
+    "empleadoId": "IfpAJFwB3EQ5ZkvvGyuFLSerXtG2",
+    "empleadoNombre": "LETICIA MORENO JIMÉNEZ",
+    "tipo": "VACACIONES",
+    "fechaInicio": {
+      "_seconds": 1765000800,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1766815200,
+      "_nanoseconds": 0
+    },
+    "motivo": "Sábados diciembre a cuenta de vacaciones ",
+    "diasSolicitados": 4,
+    "diasVencidosUtilizados": 0,
+    "diasDisponiblesUtilizados": 4,
+    "fechaSolicitud": {
+      "_seconds": 1764694730,
+      "_nanoseconds": 631000000
+    },
+    "documentacion": [],
+    "esMedioDia": false,
+    "diasIndividuales": [
+      {
+        "_seconds": 1765000800,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1765605600,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1766210400,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1766815200,
+        "_nanoseconds": 0
+      }
+    ],
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "fechaRespuesta": {
+          "_seconds": 1764787660,
+          "_nanoseconds": 337000000
+        },
+        "estado": "APROBADO",
+        "comentarios": "",
+        "tipoAprobador": "JEFE_DIRECTO",
+        "nivel": 1,
+        "plazoMaximo": {
+          "_seconds": 1764953929,
+          "_nanoseconds": 954000000
+        },
+        "fechaVisto": {
+          "_seconds": 1764787571,
+          "_nanoseconds": 277000000
+        },
+        "aprobadorId": "tsGKXaFd3rQ7ZrnpKbOYM4UTlNY2",
+        "aprobadorNombre": "LUIS FERNANDO ALVARADO RUÍZ"
+      },
+      {
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "tipoAprobador": "RRHH",
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "nivel": 2,
+        "plazoMaximo": {
+          "_seconds": 1765126730,
+          "_nanoseconds": 631000000
+        },
+        "estado": "APROBADO",
+        "fechaRespuesta": {
+          "_seconds": 1764860384,
+          "_nanoseconds": 989000000
+        },
+        "comentarios": ""
+      }
+    ],
+    "historial": [
+      {
+        "accion": "Solicitud aprobada completamente",
+        "usuarioNombre": "Sistema",
+        "fecha": {
+          "_seconds": 1764787660,
+          "_nanoseconds": 337000000
+        },
+        "usuario": "tsGKXaFd3rQ7ZrnpKbOYM4UTlNY2"
+      },
+      {
+        "fecha": {
+          "_seconds": 1764860384,
+          "_nanoseconds": 989000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1764860386,
+      "_nanoseconds": 564000000
+    },
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+  }
+}

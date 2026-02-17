@@ -1,0 +1,92 @@
+{
+  "solicitudId": "uedGc8O3diGj1NHggbj7",
+  "docPath": "solicitudesVacacionesPermisos/uedGc8O3diGj1NHggbj7",
+  "data": {
+    "folio": "0116",
+    "empleadoId": "IfpAJFwB3EQ5ZkvvGyuFLSerXtG2",
+    "empleadoNombre": "LETICIA MORENO JIMÉNEZ",
+    "tipo": "VACACIONES",
+    "fechaInicio": {
+      "_seconds": 1759816800,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1759816800,
+      "_nanoseconds": 0
+    },
+    "motivo": "Permiso a cuenta de vacaciones porque mi nena estaba enferma",
+    "diasSolicitados": 1,
+    "diasVencidosUtilizados": 1,
+    "diasDisponiblesUtilizados": 0,
+    "fechaSolicitud": {
+      "_seconds": 1759948986,
+      "_nanoseconds": 569000000
+    },
+    "documentacion": [],
+    "esMedioDia": false,
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "estado": "APROBADO",
+        "plazoMaximo": {
+          "_seconds": 1760208185,
+          "_nanoseconds": 641000000
+        },
+        "fechaRespuesta": {
+          "_seconds": 1760021543,
+          "_nanoseconds": 391000000
+        },
+        "tipoAprobador": "JEFE_DIRECTO",
+        "nivel": 1,
+        "fechaVisto": {
+          "_seconds": 1760021523,
+          "_nanoseconds": 387000000
+        },
+        "aprobadorNombre": "LUIS FERNANDO ALVARADO RUÍZ",
+        "comentarios": "",
+        "aprobadorId": "tsGKXaFd3rQ7ZrnpKbOYM4UTlNY2"
+      },
+      {
+        "estado": "APROBADO",
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "plazoMaximo": {
+          "_seconds": 1760380986,
+          "_nanoseconds": 569000000
+        },
+        "tipoAprobador": "RRHH",
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "nivel": 2,
+        "fechaRespuesta": {
+          "_seconds": 1760137059,
+          "_nanoseconds": 874000000
+        },
+        "comentarios": ""
+      }
+    ],
+    "historial": [
+      {
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "tsGKXaFd3rQ7ZrnpKbOYM4UTlNY2",
+        "usuarioNombre": "Sistema",
+        "fecha": {
+          "_seconds": 1760021543,
+          "_nanoseconds": 391000000
+        }
+      },
+      {
+        "fecha": {
+          "_seconds": 1760137059,
+          "_nanoseconds": 874000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1760137061,
+      "_nanoseconds": 507000000
+    },
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+  }
+}

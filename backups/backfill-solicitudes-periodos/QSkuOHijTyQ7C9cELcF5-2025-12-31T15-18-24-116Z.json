@@ -1,0 +1,93 @@
+{
+  "solicitudId": "QSkuOHijTyQ7C9cELcF5",
+  "docPath": "solicitudesVacacionesPermisos/QSkuOHijTyQ7C9cELcF5",
+  "data": {
+    "folio": "0147",
+    "empleadoId": "iGgGZ0OX16UuxvmUOc0C9nNXFHl1",
+    "empleadoNombre": "ALEXANDRO GUTIÉRREZ NIBRA",
+    "tipo": "VACACIONES",
+    "fechaInicio": {
+      "_seconds": 1760594400,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1760594400,
+      "_nanoseconds": 0
+    },
+    "motivo": "Trámites personales ",
+    "diasSolicitados": 0.5,
+    "diasVencidosUtilizados": 0,
+    "diasDisponiblesUtilizados": 0.5,
+    "fechaSolicitud": {
+      "_seconds": 1760541400,
+      "_nanoseconds": 891000000
+    },
+    "documentacion": [],
+    "esMedioDia": true,
+    "tipoMedioDia": "TARDE",
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "nivel": 1,
+        "tipoAprobador": "JEFE_DIRECTO",
+        "comentarios": "",
+        "plazoMaximo": {
+          "_seconds": 1760800600,
+          "_nanoseconds": 441000000
+        },
+        "fechaVisto": {
+          "_seconds": 1760713995,
+          "_nanoseconds": 1000000
+        },
+        "estado": "APROBADO",
+        "aprobadorNombre": "CARLOS FERNANDO GARCÍA CASTELLANOS",
+        "aprobadorId": "s4li1dGXBMfBRungYUqJk35fCdc2",
+        "fechaRespuesta": {
+          "_seconds": 1761236063,
+          "_nanoseconds": 534000000
+        }
+      },
+      {
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "nivel": 2,
+        "estado": "APROBADO",
+        "plazoMaximo": {
+          "_seconds": 1760973400,
+          "_nanoseconds": 891000000
+        },
+        "tipoAprobador": "RRHH",
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "fechaRespuesta": {
+          "_seconds": 1761606020,
+          "_nanoseconds": 624000000
+        },
+        "comentarios": ""
+      }
+    ],
+    "historial": [
+      {
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "s4li1dGXBMfBRungYUqJk35fCdc2",
+        "usuarioNombre": "Sistema",
+        "fecha": {
+          "_seconds": 1761236063,
+          "_nanoseconds": 534000000
+        }
+      },
+      {
+        "fecha": {
+          "_seconds": 1761606020,
+          "_nanoseconds": 624000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1761606022,
+      "_nanoseconds": 603000000
+    },
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+  }
+}

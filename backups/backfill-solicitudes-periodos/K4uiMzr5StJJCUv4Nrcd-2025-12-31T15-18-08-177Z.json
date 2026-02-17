@@ -1,0 +1,115 @@
+{
+  "solicitudId": "K4uiMzr5StJJCUv4Nrcd",
+  "docPath": "solicitudesVacacionesPermisos/K4uiMzr5StJJCUv4Nrcd",
+  "data": {
+    "folio": "0167",
+    "empleadoId": "OmJjHr8ZrOR1tNiPkmHC6OJte8a2",
+    "empleadoNombre": "ARICEL VÁSQUEZ SANTOS",
+    "tipo": "VACACIONES",
+    "fechaInicio": {
+      "_seconds": 1761890400,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1762149600,
+      "_nanoseconds": 0
+    },
+    "motivo": "A cuenta de vacaciones ",
+    "diasSolicitados": 3,
+    "diasVencidosUtilizados": 0,
+    "diasDisponiblesUtilizados": 3,
+    "fechaSolicitud": {
+      "_seconds": 1761057581,
+      "_nanoseconds": 256000000
+    },
+    "documentacion": [],
+    "esMedioDia": false,
+    "diasIndividuales": [
+      {
+        "_seconds": 1761890400,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1761976800,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1762149600,
+        "_nanoseconds": 0
+      }
+    ],
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "comentarios": "",
+        "tipoAprobador": "JEFE_DIRECTO",
+        "plazoMaximo": {
+          "_seconds": 1761316780,
+          "_nanoseconds": 934000000
+        },
+        "fechaVisto": {
+          "_seconds": 1761159510,
+          "_nanoseconds": 16000000
+        },
+        "nivel": 1,
+        "aprobadorId": "tsGKXaFd3rQ7ZrnpKbOYM4UTlNY2",
+        "fechaRespuesta": {
+          "_seconds": 1761159609,
+          "_nanoseconds": 109000000
+        },
+        "aprobadorNombre": "LUIS FERNANDO ALVARADO RUÍZ",
+        "estado": "APROBADO"
+      },
+      {
+        "nivel": 2,
+        "tipoAprobador": "RRHH",
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "plazoMaximo": {
+          "_seconds": 1761489581,
+          "_nanoseconds": 256000000
+        },
+        "estado": "APROBADO",
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "fechaRespuesta": {
+          "_seconds": 1764178370,
+          "_nanoseconds": 52000000
+        },
+        "comentarios": ""
+      }
+    ],
+    "historial": [
+      {
+        "usuarioNombre": "Sistema",
+        "usuario": "tsGKXaFd3rQ7ZrnpKbOYM4UTlNY2",
+        "accion": "Solicitud aprobada completamente",
+        "fecha": {
+          "_seconds": 1761159609,
+          "_nanoseconds": 109000000
+        }
+      },
+      {
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "fecha": {
+          "_seconds": 1761231356,
+          "_nanoseconds": 868000000
+        },
+        "usuarioNombre": "Sistema",
+        "accion": "Solicitud aprobada completamente"
+      },
+      {
+        "fecha": {
+          "_seconds": 1764178370,
+          "_nanoseconds": 52000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1764178371,
+      "_nanoseconds": 408000000
+    }
+  }
+}

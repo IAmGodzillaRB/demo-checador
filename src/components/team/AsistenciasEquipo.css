@@ -1,0 +1,221 @@
+/* Estilos responsive para AsistenciasEquipo */
+
+/* Modal responsive */
+.responsive-modal .ant-modal-body {
+  padding: 12px !important;
+}
+
+@media (min-width: 640px) {
+  .responsive-modal .ant-modal-body {
+    padding: 24px !important;
+  }
+}
+
+/* Tabs responsive */
+.responsive-tabs .ant-tabs-tab {
+  padding: 8px 12px !important;
+  font-size: 12px !important;
+}
+
+@media (min-width: 640px) {
+  .responsive-tabs .ant-tabs-tab {
+    padding: 12px 16px !important;
+    font-size: 14px !important;
+  }
+}
+
+/* Mejoras para tarjetas móviles */
+.mobile-employee-card {
+  transition: all 0.2s ease;
+}
+
+.mobile-employee-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Mejoras para estadísticas en móvil */
+.mobile-stat-card {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 640px) {
+  .mobile-stat-card {
+    min-height: 70px;
+  }
+}
+
+/* Mejoras para el header responsive */
+.responsive-header {
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .responsive-header {
+    gap: 12px;
+  }
+}
+
+/* Mejoras para la tabla en móvil */
+@media (max-width: 1024px) {
+  .ant-table-wrapper {
+    overflow-x: auto;
+  }
+  
+  .ant-table-thead > tr > th {
+    font-size: 12px !important;
+    padding: 8px 4px !important;
+  }
+  
+  .ant-table-tbody > tr > td {
+    font-size: 12px !important;
+    padding: 8px 4px !important;
+  }
+}
+
+/* Mejoras para los tags en móvil */
+@media (max-width: 640px) {
+  .ant-tag {
+    font-size: 10px !important;
+    padding: 0 4px !important;
+    line-height: 16px !important;
+  }
+}
+
+/* Mejoras para el modal en móvil */
+@media (max-width: 640px) {
+  .responsive-modal {
+    margin: 0 !important;
+    max-width: 100vw !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    top: 0 !important;
+  }
+  
+  .responsive-modal .ant-modal-content {
+    height: 100vh;
+    border-radius: 0 !important;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .responsive-modal .ant-modal-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px !important;
+  }
+  
+  .responsive-modal .ant-modal-footer {
+    border-top: 1px solid #f0f0f0;
+    padding: 12px 16px !important;
+  }
+}
+
+/* Mejoras para las listas en el modal */
+.responsive-list-item {
+  padding: 8px 0 !important;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.responsive-list-item:last-child {
+  border-bottom: none;
+}
+
+/* Mejoras para los avatares en móvil */
+@media (max-width: 640px) {
+  .ant-avatar {
+    width: 32px !important;
+    height: 32px !important;
+    line-height: 32px !important;
+    font-size: 14px !important;
+  }
+}
+
+/* Mejoras para el progress bar en móvil */
+@media (max-width: 640px) {
+  .ant-progress-text {
+    font-size: 10px !important;
+  }
+}
+
+/* Mejoras para los Select en móvil */
+@media (max-width: 640px) {
+  .ant-select {
+    font-size: 12px !important;
+  }
+  
+  .ant-select-selector {
+    font-size: 12px !important;
+    padding: 4px 8px !important;
+  }
+  
+  .ant-select-selection-item {
+    font-size: 12px !important;
+  }
+}
+
+/* Mejoras para los selectores de quincena */
+.quincenal-selectors {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 640px) {
+  .quincenal-selectors {
+    flex-wrap: nowrap;
+    gap: 16px;
+  }
+}
+
+/* Scroll suave para las listas */
+.scrollable-list {
+  scrollbar-width: thin;
+  scrollbar-color: #d1d5db #f3f4f6;
+}
+
+.scrollable-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.scrollable-list::-webkit-scrollbar-track {
+  background: #f3f4f6;
+  border-radius: 2px;
+}
+
+.scrollable-list::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 2px;
+}
+
+.scrollable-list::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* Animaciones suaves */
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mejoras para botones en móvil */
+@media (max-width: 640px) {
+  .ant-btn-sm {
+    font-size: 11px !important;
+    padding: 0 8px !important;
+    height: 28px !important;
+  }
+}

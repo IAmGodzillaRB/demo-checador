@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corrección de Vacaciones Aprobadas</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .warning {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            color: #856404;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .info {
+            background: #d1ecf1;
+            border: 1px solid #bee5eb;
+            color: #0c5460;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        button {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: #2980b9;
+        }
+        button:disabled {
+            background: #bdc3c7;
+            cursor: not-allowed;
+        }
+        .danger {
+            background: #e74c3c;
+        }
+        .danger:hover {
+            background: #c0392b;
+        }
+        .success {
+            background: #27ae60;
+        }
+        .success:hover {
+            background: #229954;
+        }
+        #resultado {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 20px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            white-space: pre-wrap;
+            max-height: 400px;
+            overflow-y: auto;
+            margin-top: 20px;
+            display: none;
+        }
+        .button-group {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .step {
+            margin: 20px 0;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            background: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔧 Corrección de Vacaciones Aprobadas</h1>
+        
+        <div class="warning">
+            <strong>⚠️ ADVERTENCIA:</strong> Este script corregirá retroactivamente las solicitudes de vacaciones aprobadas que no se descontaron correctamente. Asegúrate de tener un respaldo de la base de datos antes de ejecutar.
+        </div>
+        
+        <div class="info">
+            <strong>ℹ️ INFORMACIÓN:</strong> Este script identifica solicitudes de vacaciones aprobadas que no se descontaron correctamente debido al bug en la función <code>descontarDiasVacaciones</code> y aplica el descuento correcto.
+        </div>
+        
+        <div class="step">
+            <h3>📋 Paso 1: Abrir Consola del Navegador</h3>
+            <p>Presiona <strong>F12</strong> o <strong>Ctrl+Shift+I</strong> para abrir las herramientas de desarrollador y ve a la pestaña <strong>Console</strong>.</p>
+        </div>
+        
+        <div class="step">
+            <h3>🎯 Paso 2: Ejecutar Corrección</h3>
+            <p>Copia y pega uno de los siguientes comandos en la consola:</p>
+            
+            <div class="button-group">
+                <button onclick="copiarComando('yareli')" class="success">
+                    📋 Copiar Comando para YARELI
+                </button>
+                <button onclick="copiarComando('todas')" class="danger">
+                    📋 Copiar Comando para TODAS
+                </button>
+            </div>
+        </div>
+        
+        <div class="step">
+            <h3>📊 Paso 3: Revisar Resultados</h3>
+            <p>El script mostrará un resumen detallado de las correcciones aplicadas en la consola.</p>
+        </div>
+        
+        <div id="comandos" style="display: none;">
+            <h3>Comandos para copiar:</h3>
+            <div id="comando-yareli" style="background: #f8f9fa; padding: 10px; border-radius: 5px; margin: 10px 0; font-family: monospace;">
+                // Corregir solo las vacaciones de YARELI<br>
+                await window.corregirVacacionesYareli();
+            </div>
+            <div id="comando-todas" style="background: #f8f9fa; padding: 10px; border-radius: 5px; margin: 10px 0; font-family: monospace;">
+                // Corregir TODAS las solicitudes de vacaciones aprobadas<br>
+                await window.corregirTodasLasVacaciones();
+            </div>
+        </div>
+        
+        <div class="step">
+            <h3>🔍 Comandos Adicionales de Diagnóstico</h3>
+            <p>También puedes usar estos comandos para diagnosticar problemas:</p>
+            <div style="background: #f8f9fa; padding: 10px; border-radius: 5px; font-family: monospace;">
+                // Diagnosticar configuración de YARELI<br>
+                await window.diagnosticarVacacionesUsuario('hjLNtsazeTf0WKfd0kYraru5Zqu1');
+            </div>
+        </div>
+        
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function copiarComando(tipo) {
+            let comando = '';
+            
+            if (tipo === 'yareli') {
+                comando = 'await window.corregirVacacionesYareli();';
+            } else if (tipo === 'todas') {
+                comando = 'await window.corregirTodasLasVacaciones();';
+            }
+            
+            // Copiar al portapapeles
+            navigator.clipboard.writeText(comando).then(() => {
+                alert('✅ Comando copiado al portapapeles!\n\nAhora pégalo en la consola del navegador (F12 → Console) y presiona Enter.');
+            }).catch(err => {
+                // Fallback para navegadores que no soportan clipboard API
+                const textArea = document.createElement('textarea');
+                textArea.value = comando;
+                document.body.appendChild(textArea);
+                textArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textArea);
+                alert('✅ Comando copiado al portapapeles!\n\nAhora pégalo en la consola del navegador (F12 → Console) y presiona Enter.');
+            });
+        }
+        
+        // Mostrar información adicional
+        console.log('🔧 Script de Corrección de Vacaciones Cargado');
+        console.log('📋 Comandos disponibles:');
+        console.log('- await window.corregirVacacionesYareli() - Corrige solo YARELI');
+        console.log('- await window.corregirTodasLasVacaciones() - Corrige todas');
+        console.log('- await window.diagnosticarVacacionesUsuario("userId") - Diagnostica un usuario');
+    </script>
+</body>
+</html>

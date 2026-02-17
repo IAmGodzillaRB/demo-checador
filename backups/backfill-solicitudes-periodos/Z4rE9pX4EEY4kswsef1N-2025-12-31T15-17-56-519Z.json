@@ -1,0 +1,106 @@
+{
+  "solicitudId": "Z4rE9pX4EEY4kswsef1N",
+  "docPath": "solicitudesVacacionesPermisos/Z4rE9pX4EEY4kswsef1N",
+  "data": {
+    "folio": "0402",
+    "empleadoId": "2N3i2Xpu97OWTF5JYrrzBxyCEnh2",
+    "empleadoNombre": "Benito Alavez Prueba",
+    "tipo": "OTRO_MOTIVO",
+    "fechaInicio": {
+      "_seconds": 1764741600,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1764741600,
+      "_nanoseconds": 0
+    },
+    "motivo": "Prueba ",
+    "diasSolicitados": 1,
+    "diasVencidosUtilizados": 0,
+    "diasDisponiblesUtilizados": 1,
+    "fechaSolicitud": {
+      "_seconds": 1764807601,
+      "_nanoseconds": 321000000
+    },
+    "documentacion": [],
+    "esMedioDia": false,
+    "esPracticante": false,
+    "descontarVacaciones": true,
+    "periodoVacacionalLabel": "PRIMER",
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+    "estado": "RECHAZADA",
+    "flujoAprobacion": [
+      {
+        "tipoAprobador": "JEFE_DIRECTO",
+        "fechaVisto": {
+          "_seconds": 1764807620,
+          "_nanoseconds": 40000000
+        },
+        "comentarios": "",
+        "plazoMaximo": {
+          "_seconds": 1765066800,
+          "_nanoseconds": 953000000
+        },
+        "fechaRespuesta": {
+          "_seconds": 1764807622,
+          "_nanoseconds": 919000000
+        },
+        "aprobadorNombre": "JORGE BENITO ALAVEZ ALAVEZ",
+        "estado": "APROBADO",
+        "aprobadorId": "7NHMgqBauJav7ko65ceeEdsiwWO2",
+        "nivel": 1
+      },
+      {
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "estado": "RECHAZADO",
+        "plazoMaximo": {
+          "_seconds": 1765239601,
+          "_nanoseconds": 321000000
+        },
+        "fechaRespuesta": {
+          "_seconds": 1765569262,
+          "_nanoseconds": 572000000
+        },
+        "nivel": 2,
+        "tipoAprobador": "RRHH",
+        "comentarios": "NO EXISTE"
+      }
+    ],
+    "historial": [
+      {
+        "usuarioNombre": "Sistema",
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "7NHMgqBauJav7ko65ceeEdsiwWO2",
+        "fecha": {
+          "_seconds": 1764807622,
+          "_nanoseconds": 919000000
+        }
+      },
+      {
+        "fecha": {
+          "_seconds": 1764807639,
+          "_nanoseconds": 114000000
+        },
+        "usuarioNombre": "Sistema",
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+      },
+      {
+        "fecha": {
+          "_seconds": 1765569262,
+          "_nanoseconds": 572000000
+        },
+        "accion": "Solicitud rechazada",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema",
+        "comentario": "NO EXISTE"
+      }
+    ],
+    "comentarios": "NO EXISTE",
+    "fechaRespuesta": {
+      "_seconds": 1765569262,
+      "_nanoseconds": 572000000
+    }
+  }
+}

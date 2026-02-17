@@ -1,0 +1,101 @@
+{
+  "solicitudId": "lLhsk6qgP80visJEsKNW",
+  "docPath": "solicitudesVacacionesPermisos/lLhsk6qgP80visJEsKNW",
+  "data": {
+    "folio": "0219",
+    "empleadoId": "OjC13VMKnzV1YoDRVnGRVhZHht32",
+    "empleadoNombre": "ALAN SÁNCHEZ GARCÍA",
+    "tipo": "VACACIONES",
+    "fechaInicio": {
+      "_seconds": 1761890400,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1761976800,
+      "_nanoseconds": 0
+    },
+    "motivo": "Vacasiones",
+    "diasSolicitados": 2,
+    "diasVencidosUtilizados": 0,
+    "diasDisponiblesUtilizados": 2,
+    "fechaSolicitud": {
+      "_seconds": 1761855064,
+      "_nanoseconds": 94000000
+    },
+    "documentacion": [],
+    "esMedioDia": false,
+    "diasAprobados": 1,
+    "esAprobacionParcial": true,
+    "fechasAprobadas": [
+      {
+        "_seconds": 1761890400,
+        "_nanoseconds": 0
+      }
+    ],
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "estado": "APROBADO",
+        "nivel": 1,
+        "tipoAprobador": "JEFE_DIRECTO",
+        "aprobadorNombre": "LUIS FERNANDO ALVARADO RUÍZ",
+        "fechaVisto": {
+          "_seconds": 1761862179,
+          "_nanoseconds": 24000000
+        },
+        "fechaRespuesta": {
+          "_seconds": 1761877343,
+          "_nanoseconds": 437000000
+        },
+        "plazoMaximo": {
+          "_seconds": 1762114263,
+          "_nanoseconds": 662000000
+        },
+        "aprobadorId": "tsGKXaFd3rQ7ZrnpKbOYM4UTlNY2",
+        "comentarios": ""
+      },
+      {
+        "plazoMaximo": {
+          "_seconds": 1762287064,
+          "_nanoseconds": 94000000
+        },
+        "estado": "APROBADO",
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "tipoAprobador": "RRHH",
+        "nivel": 2,
+        "fechaRespuesta": {
+          "_seconds": 1761923161,
+          "_nanoseconds": 124000000
+        },
+        "comentarios": ""
+      }
+    ],
+    "historial": [
+      {
+        "fecha": {
+          "_seconds": 1761877343,
+          "_nanoseconds": 437000000
+        },
+        "comentario": "📅 Días aprobados: 31/10/2025. Los días no aprobados quedan disponibles para una nueva solicitud.",
+        "usuario": "tsGKXaFd3rQ7ZrnpKbOYM4UTlNY2",
+        "usuarioNombre": "Sistema",
+        "accion": "Solicitud aprobada parcialmente (1 de 2 días)"
+      },
+      {
+        "fecha": {
+          "_seconds": 1761923161,
+          "_nanoseconds": 124000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1761923162,
+      "_nanoseconds": 906000000
+    },
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+  }
+}

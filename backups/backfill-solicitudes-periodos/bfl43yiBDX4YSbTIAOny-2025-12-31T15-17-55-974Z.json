@@ -1,0 +1,114 @@
+{
+  "solicitudId": "bfl43yiBDX4YSbTIAOny",
+  "docPath": "solicitudesVacacionesPermisos/bfl43yiBDX4YSbTIAOny",
+  "data": {
+    "motivo": "Prueba",
+    "folio": "0069",
+    "fechaFin": {
+      "_seconds": 1761890400,
+      "_nanoseconds": 0
+    },
+    "esMedioDia": false,
+    "empleadoId": "2N3i2Xpu97OWTF5JYrrzBxyCEnh2",
+    "diasDisponiblesUtilizados": 5,
+    "fechaInicio": {
+      "_seconds": 1759557600,
+      "_nanoseconds": 0
+    },
+    "fechaSolicitud": {
+      "_seconds": 1759181080,
+      "_nanoseconds": 997000000
+    },
+    "documentacion": [],
+    "empleadoNombre": "Benito Alavez Prueba",
+    "diasSolicitados": 5,
+    "diasVencidosUtilizados": 0,
+    "tipo": "VACACIONES",
+    "diasIndividuales": [
+      {
+        "_seconds": 1759557600,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1760162400,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1760767200,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1761372000,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1761890400,
+        "_nanoseconds": 0
+      }
+    ],
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "fechaVisto": {
+          "_seconds": 1759181104,
+          "_nanoseconds": 758000000
+        },
+        "plazoMaximo": {
+          "_seconds": 1759440280,
+          "_nanoseconds": 468000000
+        },
+        "fechaRespuesta": {
+          "_seconds": 1759182499,
+          "_nanoseconds": 486000000
+        },
+        "tipoAprobador": "JEFE_DIRECTO",
+        "estado": "APROBADO",
+        "aprobadorNombre": "JORGE BENITO ALAVEZ ALAVEZ",
+        "nivel": 1,
+        "comentarios": "",
+        "aprobadorId": "7NHMgqBauJav7ko65ceeEdsiwWO2"
+      },
+      {
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "comentarios": "",
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "nivel": 2,
+        "estado": "APROBADO",
+        "fechaRespuesta": {
+          "_seconds": 1759184556,
+          "_nanoseconds": 731000000
+        },
+        "plazoMaximo": {
+          "_seconds": 1759613080,
+          "_nanoseconds": 996000000
+        },
+        "tipoAprobador": "RRHH"
+      }
+    ],
+    "historial": [
+      {
+        "fecha": {
+          "_seconds": 1759182499,
+          "_nanoseconds": 486000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "7NHMgqBauJav7ko65ceeEdsiwWO2",
+        "usuarioNombre": "Sistema"
+      },
+      {
+        "fecha": {
+          "_seconds": 1759184556,
+          "_nanoseconds": 730000000
+        },
+        "usuarioNombre": "Sistema",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "accion": "Solicitud aprobada completamente"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1759184558,
+      "_nanoseconds": 905000000
+    },
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+  }
+}

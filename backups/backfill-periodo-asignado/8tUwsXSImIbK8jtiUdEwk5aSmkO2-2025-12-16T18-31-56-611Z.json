@@ -1,0 +1,281 @@
+{
+  "uid": "8tUwsXSImIbK8jtiUdEwk5aSmkO2",
+  "docPath": "usuarios/8tUwsXSImIbK8jtiUdEwk5aSmkO2/vacaciones/historial",
+  "data": {
+    "periodos": [
+      {
+        "año": 1,
+        "diasCorresponden": 12,
+        "diasTomados": 6,
+        "diasVencidos": 6,
+        "fechaVencimiento": {
+          "_seconds": 1680328800,
+          "_nanoseconds": 0
+        },
+        "solicitudesIds": [],
+        "detallesDiasTomados": [
+          {
+            "numero": 1,
+            "año": 2021,
+            "mes": 2,
+            "diasSeleccionados": [
+              3
+            ],
+            "quincena": 3,
+            "totalDias": 1,
+            "comentarios": "- 1 DÍA A CUENTA DE VACACIONES (03/02/2021)",
+            "id": "1757535867776"
+          },
+          {
+            "numero": 1,
+            "año": 2023,
+            "mes": 8,
+            "diasSeleccionados": [
+              18
+            ],
+            "quincena": 16,
+            "totalDias": 1,
+            "comentarios": "- 1 DÍA A CUENTA DE VACACIONES (18/08/2023)\n",
+            "id": "1757535886698"
+          },
+          {
+            "numero": 1,
+            "año": 2021,
+            "mes": 8,
+            "diasSeleccionados": [
+              24
+            ],
+            "quincena": 16,
+            "totalDias": 1,
+            "comentarios": "- 1 DÍA A CUENTA DE VACACIONES (24/08/2021)\n",
+            "id": "1757535920816"
+          },
+          {
+            "numero": 1,
+            "año": 2021,
+            "mes": 11,
+            "diasSeleccionados": [
+              30
+            ],
+            "quincena": 22,
+            "totalDias": 1,
+            "comentarios": "- 1 DÍA A CUENTA DE VACACIONES (30/11/2021)",
+            "id": "1757535945210"
+          },
+          {
+            "numero": 1,
+            "año": 2023,
+            "mes": 5,
+            "diasSeleccionados": [
+              4
+            ],
+            "quincena": 9,
+            "totalDias": 1,
+            "comentarios": "- 1 DÍA A CUENTA DE VACACIONES (04/05/2023)\n\n",
+            "id": "1757536028219"
+          },
+          {
+            "numero": 1,
+            "año": 2023,
+            "mes": 5,
+            "diasSeleccionados": [
+              20
+            ],
+            "quincena": 10,
+            "totalDias": 1,
+            "comentarios": "- 1 DÍA A CUENTA DE VACACIONES (20/05/2023)",
+            "id": "1757536044867"
+          }
+        ]
+      },
+      {
+        "año": 2,
+        "diasCorresponden": 14,
+        "diasTomados": 14,
+        "diasVencidos": 0,
+        "fechaVencimiento": {
+          "_seconds": 1711951200,
+          "_nanoseconds": 0
+        },
+        "solicitudesIds": [],
+        "detallesDiasTomados": [
+          {
+            "numero": 14,
+            "año": 2021,
+            "mes": 1,
+            "diasSeleccionados": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              18
+            ],
+            "quincena": 1,
+            "totalDias": 14,
+            "comentarios": "VCACIONES ",
+            "id": "1759254849099"
+          }
+        ]
+      },
+      {
+        "año": 3,
+        "diasCorresponden": 16,
+        "diasTomados": 16,
+        "diasVencidos": 0,
+        "fechaVencimiento": {
+          "_seconds": 1743487200,
+          "_nanoseconds": 0
+        },
+        "solicitudesIds": [],
+        "detallesDiasTomados": [
+          {
+            "numero": 16,
+            "año": 2020,
+            "mes": 1,
+            "diasSeleccionados": [
+              9,
+              10,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              27
+            ],
+            "quincena": 2,
+            "totalDias": 16,
+            "comentarios": "VACACIONES ",
+            "id": "1759254874670"
+          }
+        ]
+      },
+      {
+        "año": 4,
+        "diasCorresponden": 18,
+        "diasTomados": 12,
+        "diasVencidos": 0,
+        "fechaVencimiento": {
+          "_seconds": 1775023200,
+          "_nanoseconds": 0
+        },
+        "solicitudesIds": [],
+        "detallesDiasTomados": [
+          {
+            "numero": 1,
+            "año": 2025,
+            "mes": 8,
+            "diasSeleccionados": [
+              27
+            ],
+            "quincena": 16,
+            "totalDias": 1,
+            "comentarios": "VACACIONES 1 DÍA 27 AGO 2025",
+            "id": "1759255063135"
+          },
+          {
+            "numero": 2,
+            "año": 2025,
+            "mes": 9,
+            "diasSeleccionados": [
+              30
+            ],
+            "quincena": 18,
+            "totalDias": 1,
+            "comentarios": "Folio: #0077",
+            "id": "auto-oPUvwu9uT8r6H5rTUV8k"
+          },
+          {
+            "numero": 3,
+            "año": 2025,
+            "mes": 10,
+            "diasSeleccionados": [
+              31,
+              3
+            ],
+            "quincena": 20,
+            "totalDias": 3,
+            "comentarios": "Folio: #0196",
+            "id": "auto-sXrFnL62KCyXJpI2dYgA"
+          },
+          {
+            "numero": 4,
+            "año": 2025,
+            "mes": 11,
+            "diasSeleccionados": [
+              4
+            ],
+            "quincena": 21,
+            "totalDias": 1,
+            "comentarios": "Folio: #0256",
+            "id": "auto-mhIqaizyOCqkPa9ZvQR0"
+          },
+          {
+            "numero": 5,
+            "año": 2025,
+            "mes": 11,
+            "diasSeleccionados": [
+              24
+            ],
+            "quincena": 22,
+            "totalDias": 2,
+            "comentarios": "Folio: #0281",
+            "id": "auto-DPxQr4ToeSXLJpETEyGj"
+          },
+          {
+            "numero": 6,
+            "año": 2025,
+            "mes": 12,
+            "diasSeleccionados": [
+              5,
+              8,
+              9
+            ],
+            "quincena": 23,
+            "totalDias": 4,
+            "comentarios": "Folio: #0293",
+            "id": "auto-A7CKjrtsMcK55g5blqel"
+          }
+        ]
+      },
+      {
+        "año": 5,
+        "diasCorresponden": 10,
+        "diasTomados": 0,
+        "diasVencidos": 0,
+        "fechaVencimiento": {
+          "_seconds": 1806559200,
+          "_nanoseconds": 0
+        },
+        "solicitudesIds": [],
+        "detallesDiasTomados": []
+      }
+    ],
+    "resumenActual": {
+      "totalAcumuladas": 22,
+      "totalTomadas": 48,
+      "totalDisponibles": 16,
+      "totalVencidas": 6,
+      "ultimaActualizacion": {
+        "_seconds": 1765902037,
+        "_nanoseconds": 501000000
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "solicitudId": "2VozqpTvFIpsCTWeEAa8",
+  "docPath": "solicitudesVacacionesPermisos/2VozqpTvFIpsCTWeEAa8",
+  "data": {
+    "folio": "0081",
+    "empleadoId": "2N3i2Xpu97OWTF5JYrrzBxyCEnh2",
+    "empleadoNombre": "Benito Alavez Prueba",
+    "fechaInicio": {
+      "_seconds": 1759384800,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1759384800,
+      "_nanoseconds": 0
+    },
+    "motivo": "Prueba ",
+    "diasSolicitados": 1,
+    "diasDisponiblesUtilizados": 0,
+    "fechaSolicitud": {
+      "_seconds": 1759346146,
+      "_nanoseconds": 553000000
+    },
+    "documentacion": [],
+    "esMedioDia": false,
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+    "diasVencidosUtilizados": 1,
+    "descontarVacaciones": true,
+    "tipo": "VACACIONES",
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "comentarios": "",
+        "fechaVisto": {
+          "_seconds": 1759346152,
+          "_nanoseconds": 540000000
+        },
+        "tipoAprobador": "JEFE_DIRECTO",
+        "nivel": 1,
+        "aprobadorNombre": "JORGE BENITO ALAVEZ ALAVEZ",
+        "estado": "APROBADO",
+        "aprobadorId": "7NHMgqBauJav7ko65ceeEdsiwWO2",
+        "plazoMaximo": {
+          "_seconds": 1759605346,
+          "_nanoseconds": 73000000
+        },
+        "fechaRespuesta": {
+          "_seconds": 1759346155,
+          "_nanoseconds": 993000000
+        }
+      },
+      {
+        "nivel": 2,
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "comentarios": "",
+        "fechaRespuesta": {
+          "_seconds": 1759348369,
+          "_nanoseconds": 766000000
+        },
+        "plazoMaximo": {
+          "_seconds": 1759778146,
+          "_nanoseconds": 553000000
+        },
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "tipoAprobador": "RRHH",
+        "estado": "APROBADO"
+      }
+    ],
+    "historial": [
+      {
+        "fecha": {
+          "_seconds": 1759346155,
+          "_nanoseconds": 993000000
+        },
+        "usuario": "7NHMgqBauJav7ko65ceeEdsiwWO2",
+        "accion": "Solicitud aprobada completamente",
+        "usuarioNombre": "Sistema"
+      },
+      {
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "fecha": {
+          "_seconds": 1759346167,
+          "_nanoseconds": 0
+        },
+        "usuarioNombre": "Sistema",
+        "accion": "Solicitud aprobada completamente"
+      },
+      {
+        "fecha": {
+          "_seconds": 1759346579,
+          "_nanoseconds": 567000000
+        },
+        "usuarioNombre": "Sistema",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "accion": "Solicitud aprobada completamente"
+      },
+      {
+        "accion": "Solicitud aprobada completamente",
+        "fecha": {
+          "_seconds": 1759348369,
+          "_nanoseconds": 765000000
+        },
+        "usuarioNombre": "Sistema",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1759348371,
+      "_nanoseconds": 300000000
+    }
+  }
+}

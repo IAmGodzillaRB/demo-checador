@@ -1,0 +1,87 @@
+import { useState, useEffect } from 'react';
+import { notification } from 'antd';
+import { auth } from '../services/firebaseConfig';
+import { PermisosService } from '../services/PermisosService';
+import { JerarquiaService } from '../services/JerarquiaService';
+import { NotificacionesService } from '../services/NotificacionesService';
+import { SolicitudPermiso } from '../types/solicitudPermiso';
+
+interface UseSolicitudesPendientesProps {
+  searchTerm?: string;
+}
+
+interface UseSolicitudesPendientesResult {
+  solicitudes: SolicitudPermiso[];
+  loading: boolean;
+  refresh: () => Promise<void>;
+  error: string | null;
+}
+
+export const useSolicitudesPendientes = ({ searchTerm = '' }: UseSolicitudesPendientesProps): UseSolicitudesPendientesResult => {
+  const [solicitudes, setSolicitudes] = useState<SolicitudPermiso[]>([]);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const userId = auth.currentUser?.uid || '';
+
+  const permisosService = new PermisosService(new JerarquiaService(), new NotificacionesService());
+
+  const loadSolicitudesPendientes = async () => {
+    console.log(`[useSolicitudesPendientes] Iniciando carga de solicitudes para userId: ${userId}, searchTerm: "${searchTerm}"`);
+    
+    if (!userId) {
+      const errorMessage = 'No hay usuario autenticado';
+      console.error(`[useSolicitudesPendientes] Error: ${errorMessage}`);
+      setError(errorMessage);
+      notification.error({
+        message: 'Error',
+        description: errorMessage,
+      });
+      return;
+    }
+
+    try {
+      setLoading(true);
+      setError(null);
+      const solicitudesData = await permisosService.obtenerSolicitudesPendientesAprobacion(userId);
+      console.log(`[useSolicitudesPendientes] Solicitudes recuperadas desde Firestore:`, solicitudesData);
+
+      // Filtrar por búsqueda
+      let solicitudesFiltradas = solicitudesData;
+      if (searchTerm.trim()) {
+        console.log(`[useSolicitudesPendientes] Aplicando filtro de búsqueda con searchTerm: "${searchTerm}"`);
+        solicitudesFiltradas = solicitudesData.filter(
+          (s) =>
+            s.tipo.toLowerCase().includes(searchTerm.toLowerCase()) ||
+            s.motivo.toLowerCase().includes(searchTerm.toLowerCase())
+        );
+        console.log(`[useSolicitudesPendientes] Solicitudes después de filtro por searchTerm:`, solicitudesFiltradas);
+      }
+
+      setSolicitudes(solicitudesFiltradas);
+      console.log(`[useSolicitudesPendientes] Estado solicitudes actualizado:`, solicitudesFiltradas);
+    } catch (err) {
+      const errorMessage = 'No se pudieron cargar las solicitudes pendientes';
+      console.error(`[useSolicitudesPendientes] Error al cargar solicitudes:`, err);
+      setError(errorMessage);
+      notification.error({
+        message: 'Error al cargar solicitudes',
+        description: errorMessage,
+      });
+    } finally {
+      setLoading(false);
+      console.log(`[useSolicitudesPendientes] Carga finalizada, loading: ${false}`);
+    }
+  };
+
+  useEffect(() => {
+    console.log(`[useSolicitudesPendientes] Ejecutando useEffect con userId: ${userId}, searchTerm: "${searchTerm}"`);
+    loadSolicitudesPendientes();
+  }, [searchTerm, userId]);
+
+  return {
+    solicitudes,
+    loading,
+    refresh: loadSolicitudesPendientes,
+    error,
+  };
+};

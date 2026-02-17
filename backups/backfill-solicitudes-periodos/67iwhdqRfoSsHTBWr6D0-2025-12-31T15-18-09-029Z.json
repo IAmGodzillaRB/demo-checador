@@ -1,0 +1,103 @@
+{
+  "solicitudId": "67iwhdqRfoSsHTBWr6D0",
+  "docPath": "solicitudesVacacionesPermisos/67iwhdqRfoSsHTBWr6D0",
+  "data": {
+    "folio": "0136",
+    "empleadoId": "QvEKUBnMEtSvn59ffsYUEKtZPvG3",
+    "empleadoNombre": "TANIA MENDOZA LUIS",
+    "tipo": "VACACIONES",
+    "fechaInicio": {
+      "_seconds": 1759730400,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1759730400,
+      "_nanoseconds": 0
+    },
+    "motivo": "Me quedé dormida y por eso no vine a trabajar y por eso se metió como un día de vacaciones ",
+    "diasSolicitados": 1,
+    "diasVencidosUtilizados": 1,
+    "diasDisponiblesUtilizados": 0,
+    "fechaSolicitud": {
+      "_seconds": 1760369140,
+      "_nanoseconds": 748000000
+    },
+    "documentacion": [],
+    "esMedioDia": false,
+    "comentarios": "DÍAS OTORGADOS SIN DESCUENTO DE VACACIONES",
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "aprobadorId": "a2bBU0Yprobe1P3DSy4MBRLpzqW2",
+        "comentarios": "",
+        "tipoAprobador": "JEFE_DIRECTO",
+        "plazoMaximo": {
+          "_seconds": 1760628340,
+          "_nanoseconds": 216000000
+        },
+        "fechaRespuesta": {
+          "_seconds": 1760397730,
+          "_nanoseconds": 903000000
+        },
+        "estado": "APROBADO",
+        "fechaVisto": {
+          "_seconds": 1760397614,
+          "_nanoseconds": 570000000
+        },
+        "nivel": 1,
+        "aprobadorNombre": "MANUEL ANTONIO MARTÍNEZ HERNÁNDEZ"
+      },
+      {
+        "comentarios": "",
+        "tipoAprobador": "RRHH",
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "estado": "APROBADO",
+        "fechaRespuesta": {
+          "_seconds": 1760398619,
+          "_nanoseconds": 449000000
+        },
+        "plazoMaximo": {
+          "_seconds": 1760801140,
+          "_nanoseconds": 747000000
+        },
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "nivel": 2
+      }
+    ],
+    "historial": [
+      {
+        "fecha": {
+          "_seconds": 1760397730,
+          "_nanoseconds": 903000000
+        },
+        "usuario": "a2bBU0Yprobe1P3DSy4MBRLpzqW2",
+        "accion": "Solicitud aprobada completamente",
+        "usuarioNombre": "Sistema"
+      },
+      {
+        "accion": "Solicitud rechazada",
+        "comentario": "DÍAS OTORGADOS SIN DESCUENTO DE VACACIONES",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema",
+        "fecha": {
+          "_seconds": 1760398016,
+          "_nanoseconds": 583000000
+        }
+      },
+      {
+        "fecha": {
+          "_seconds": 1760398619,
+          "_nanoseconds": 449000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1760398621,
+      "_nanoseconds": 202000000
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "solicitudId": "hPn9qILeDgZ8Y0qoKvxN",
+  "docPath": "solicitudesVacacionesPermisos/hPn9qILeDgZ8Y0qoKvxN",
+  "data": {
+    "folio": "0351",
+    "empleadoId": "SIV8fyM05whj3Ui3bd4Lszz7GeC2",
+    "empleadoNombre": "MIGUEL ANGEL JAVIER AQUINO SANTIAGO ",
+    "tipo": "VACACIONES",
+    "fechaInicio": {
+      "_seconds": 1764482400,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1764828000,
+      "_nanoseconds": 0
+    },
+    "motivo": "Visitar el santuario de la virgen peregrina STA Catarina JUQUILA ",
+    "diasSolicitados": 5,
+    "diasVencidosUtilizados": 5,
+    "diasDisponiblesUtilizados": 0,
+    "fechaSolicitud": {
+      "_seconds": 1764025881,
+      "_nanoseconds": 108000000
+    },
+    "documentacion": [],
+    "esMedioDia": false,
+    "diasAprobados": 4,
+    "esAprobacionParcial": true,
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "aprobadorId": "9DAZUGykLWcgkQ7ChAAoCgjq1Qm2",
+        "fechaRespuesta": {
+          "_seconds": 1764434170,
+          "_nanoseconds": 504000000
+        },
+        "comentarios": "",
+        "fechaVisto": {
+          "_seconds": 1764434047,
+          "_nanoseconds": 404000000
+        },
+        "tipoAprobador": "JEFE_DIRECTO",
+        "plazoMaximo": {
+          "_seconds": 1764285080,
+          "_nanoseconds": 295000000
+        },
+        "aprobadorNombre": "BARBARA ALBERICA CASTRO RUIZ",
+        "estado": "APROBADO",
+        "nivel": 1
+      },
+      {
+        "estado": "APROBADO",
+        "nivel": 2,
+        "plazoMaximo": {
+          "_seconds": 1764457881,
+          "_nanoseconds": 107000000
+        },
+        "tipoAprobador": "RRHH",
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "fechaRespuesta": {
+          "_seconds": 1764453177,
+          "_nanoseconds": 851000000
+        },
+        "comentarios": ""
+      }
+    ],
+    "historial": [
+      {
+        "comentario": "📅 Días aprobados: 01/12/2025, 02/12/2025, 03/12/2025, 04/12/2025. Los días no aprobados quedan disponibles para una nueva solicitud.",
+        "fecha": {
+          "_seconds": 1764434170,
+          "_nanoseconds": 498000000
+        },
+        "accion": "Solicitud aprobada parcialmente (4 de 5 días)",
+        "usuario": "9DAZUGykLWcgkQ7ChAAoCgjq1Qm2",
+        "usuarioNombre": "Sistema"
+      },
+      {
+        "fecha": {
+          "_seconds": 1764453177,
+          "_nanoseconds": 851000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1764453179,
+      "_nanoseconds": 393000000
+    },
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+    "fechasAprobadas": [
+      {
+        "_seconds": 1764568800,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1764655200,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1764741600,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1764828000,
+        "_nanoseconds": 0
+      },
+      {
+        "_seconds": 1764482400,
+        "_nanoseconds": 755000000
+      }
+    ]
+  }
+}

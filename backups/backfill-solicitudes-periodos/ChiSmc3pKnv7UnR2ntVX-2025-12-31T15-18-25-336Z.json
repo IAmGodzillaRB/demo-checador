@@ -1,0 +1,94 @@
+{
+  "solicitudId": "ChiSmc3pKnv7UnR2ntVX",
+  "docPath": "solicitudesVacacionesPermisos/ChiSmc3pKnv7UnR2ntVX",
+  "data": {
+    "folio": "0230",
+    "empleadoId": "ie4lRcvcHYUMZx8D8MwrrUzdobN2",
+    "empleadoNombre": "MIGUEL ÁNGEL PASCUAL CRUZ",
+    "tipo": "VACACIONES",
+    "fechaInicio": {
+      "_seconds": 1761976800,
+      "_nanoseconds": 0
+    },
+    "fechaFin": {
+      "_seconds": 1761976800,
+      "_nanoseconds": 0
+    },
+    "motivo": "Vacaciones ",
+    "diasSolicitados": 1,
+    "diasVencidosUtilizados": 0,
+    "diasDisponiblesUtilizados": 1,
+    "fechaSolicitud": {
+      "_seconds": 1761947874,
+      "_nanoseconds": 592000000
+    },
+    "documentacion": [],
+    "esMedioDia": false,
+    "comentarios": "Inicio de nuevo periodo vacacional 2026",
+    "estado": "APROBADA",
+    "flujoAprobacion": [
+      {
+        "comentarios": "Inicio de nuevo periodo vacacional 2026",
+        "tipoAprobador": "JEFE_DIRECTO",
+        "plazoMaximo": {
+          "_seconds": 1762207074,
+          "_nanoseconds": 155000000
+        },
+        "fechaRespuesta": {
+          "_seconds": 1762026365,
+          "_nanoseconds": 858000000
+        },
+        "estado": "APROBADO",
+        "fechaVisto": {
+          "_seconds": 1762026319,
+          "_nanoseconds": 642000000
+        },
+        "nivel": 1,
+        "aprobadorNombre": "BARBARA ALBERICA CASTRO RUIZ",
+        "aprobadorId": "9DAZUGykLWcgkQ7ChAAoCgjq1Qm2"
+      },
+      {
+        "aprobadorNombre": "CAPITAL HUMANO",
+        "tipoAprobador": "RRHH",
+        "estado": "APROBADO",
+        "nivel": 2,
+        "aprobadorId": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "plazoMaximo": {
+          "_seconds": 1762379874,
+          "_nanoseconds": 592000000
+        },
+        "fechaRespuesta": {
+          "_seconds": 1762276353,
+          "_nanoseconds": 708000000
+        },
+        "comentarios": ""
+      }
+    ],
+    "historial": [
+      {
+        "fecha": {
+          "_seconds": 1762026365,
+          "_nanoseconds": 858000000
+        },
+        "usuario": "9DAZUGykLWcgkQ7ChAAoCgjq1Qm2",
+        "accion": "Solicitud aprobada completamente",
+        "comentario": "Inicio de nuevo periodo vacacional 2026",
+        "usuarioNombre": "Sistema"
+      },
+      {
+        "fecha": {
+          "_seconds": 1762276353,
+          "_nanoseconds": 708000000
+        },
+        "accion": "Solicitud aprobada completamente",
+        "usuario": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1",
+        "usuarioNombre": "Sistema"
+      }
+    ],
+    "fechaRespuesta": {
+      "_seconds": 1762276355,
+      "_nanoseconds": 834000000
+    },
+    "aprobadoPor": "Oqd4ofwTwmfNUUzIxLtwlvDj3jx1"
+  }
+}
